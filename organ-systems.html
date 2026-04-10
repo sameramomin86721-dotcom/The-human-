@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Human Organ Systems</title>
+    <style>
+      body {
+        margin: 0;
+        font-family: system-ui, sans-serif;
+        background: #10131a;
+        color: #e8eef6;
+        line-height: 1.6;
+      }
+      header {
+        background: #121827;
+        padding: 28px 24px 14px;
+        border-bottom: 1px solid #242b3f;
+      }
+      header h1 {
+        margin: 0;
+        font-size: clamp(2rem, 2.4vw, 2.6rem);
+      }
+      header p {
+        margin: 10px 0 0;
+        max-width: 780px;
+        color: #b7c2d9;
+      }
+      main {
+        max-width: 1100px;
+        margin: 0 auto;
+        padding: 24px;
+      }
+      .nav-link {
+        display: inline-block;
+        margin-top: 18px;
+        color: #7dd3fc;
+        text-decoration: none;
+        border-bottom: 1px solid transparent;
+      }
+      .nav-link:hover {
+        border-color: #7dd3fc;
+      }
+      .system-grid {
+        display: grid;
+        gap: 20px;
+        grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      }
+      .system-card {
+        background: rgba(255, 255, 255, 0.05);
+        border: 1px solid #22293f;
+        border-radius: 18px;
+        padding: 20px;
+        box-shadow: 0 12px 30px rgba(0, 0, 0, 0.18);
+      }
+      .system-card h2 {
+        margin: 0 0 10px;
+        font-size: 1.2rem;
+        color: #93c5fd;
+      }
+      .system-card p {
+        margin: 0 0 12px;
+      }
+      .system-card ul {
+        margin: 0;
+        padding-left: 18px;
+      }
+      .system-card li {
+        margin-bottom: 8px;
+      }
+      footer {
+        padding: 24px;
+        color: #99a7c7;
+        text-align: center;
+        border-top: 1px solid #242b3f;
+      }
+      @media (max-width: 640px) {
+        body {
+          padding-bottom: 30px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>Human Organ Systems</h1>
+      <p>This page lists the major human organ systems and their primary functions. It is designed as a reference companion to the 3D human model demo.</p>
+      <a class="nav-link" href="index.html">← Back to 3D model</a>
+    </header>
+    <main>
+      <div class="system-grid">
+        <section class="system-card">
+          <h2>Integumentary System</h2>
+          <p>Protects the body and helps regulate temperature.</p>
+          <ul>
+            <li>Skin, hair, nails, sweat glands</li>
+            <li>Functions: barrier protection, sensation, temperature control, vitamin D production</li>
+          </ul>
+        </section>
+
+        <section class="system-card">
+          <h2>Skeletal System</h2>
+          <p>Provides structure, support, and protection for organs.</p>
+          <ul>
+            <li>Bones, cartilage, ligaments</li>
+            <li>Functions: support, movement, mineral storage, blood cell production</li>
+          </ul>
+        </section>
+
+        <section class="system-card">
+          <h2>Muscular System</h2>
+          <p>Enables movement and maintains posture.</p>
+          <ul>
+            <li>Skeletal muscles, tendons</li>
+            <li>Functions: voluntary motion, body stabilization, heat generation</li>
+          </ul>
+        </section>
+
+        <section class="system-card">
+          <h2>Nervous System</h2>
+          <p>Controls and coordinates body activities.</p>
+          <ul>
+            <li>Brain, spinal cord, nerves, sensory organs</li>
+            <li>Functions: information processing, reflexes, sensation, response regulation</li>
+          </ul>
+        </section>
+
+        <section class="system-card">
+          <h2>Endocrine System</h2>
+          <p>Releases hormones that regulate growth, metabolism, and reproduction.</p>
+          <ul>
+            <li>Glands such as pituitary, thyroid, adrenals, pancreas, ovaries/testes</li>
+            <li>Functions: hormone secretion, long-term coordination, homeostasis</li>
+          </ul>
+        </section>
+
+        <section class="system-card">
+          <h2>Cardiovascular System</h2>
+          <p>Transports blood, nutrients, gases, and waste around the body.</p>
+          <ul>
+            <li>Heart, blood vessels, blood</li>
+            <li>Functions: oxygen delivery, nutrient transport, waste removal, temperature regulation</li>
+          </ul>
+        </section>
+
+        <section class="system-card">
+          <h2>Lymphatic / Immune System</h2>
+          <p>Protects against infection and maintains fluid balance.</p>
+          <ul>
+            <li>Lymph nodes, lymph vessels, spleen, thymus, tonsils</li>
+            <li>Functions: immune defense, fluid recovery, fat absorption</li>
+          </ul>
+        </section>
+
+        <section class="system-card">
+          <h2>Respiratory System</h2>
+          <p>Exchanges oxygen and carbon dioxide between air and blood.</p>
+          <ul>
+            <li>Nasal passages, pharynx, larynx, trachea, bronchi, lungs</li>
+            <li>Functions: breathing, gas exchange, pH balance</li>
+          </ul>
+        </section>
+
+        <section class="system-card">
+          <h2>Digestive System</h2>
+          <p>Breaks down food and absorbs nutrients.</p>
+          <ul>
+            <li>Mouth, esophagus, stomach, intestines, liver, pancreas, gallbladder</li>
+            <li>Functions: digestion, nutrient absorption, waste elimination</li>
+          </ul>
+        </section>
+
+        <section class="system-card">
+          <h2>Urinary System</h2>
+          <p>Filters blood and removes waste as urine.</p>
+          <ul>
+            <li>Kidneys, ureters, bladder, urethra</li>
+            <li>Functions: waste elimination, fluid balance, electrolyte regulation</li>
+          </ul>
+        </section>
+
+        <section class="system-card">
+          <h2>Reproductive System</h2>
+          <p>Produces sex cells and supports reproduction.</p>
+          <ul>
+            <li>Male: testes, prostate, penis</li>
+            <li>Female: ovaries, uterus, fallopian tubes, vagina</li>
+            <li>Functions: gamete production, fertilization, hormone control, pregnancy</li>
+          </ul>
+        </section>
+      </div>
+    </main>
+    <footer>
+      Complete organ system reference page for body systems and their functions.
+    </footer>
+  </body>
+</html>
